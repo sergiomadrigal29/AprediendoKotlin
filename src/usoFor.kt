@@ -12,6 +12,6 @@ fun main(){
 
     println()
 
-    // esta es otra forma de hacer un recorrido 
+    // esta es otra forma de hacer un recorrido
     for(i in 1..10) println(i)
 }
