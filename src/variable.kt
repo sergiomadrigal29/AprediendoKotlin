@@ -15,12 +15,12 @@ fun usoVariable(){
     uno puede definir el tipo de datos, puede usar var y val
      */
     // ejemplo de como se puede declarar variable segun el tipo de dato
-    var texto:String
-    var entero: Int
-    var decimal1:Double
-    var decimal2: Float
-    var boleano : Boolean
-    var caracter : Char
+    var texto: String = ""
+    var entero: Int = 0
+    var decimal1: Double = 0.0
+    var decimal2: Float = 0.0f
+    var booleano: Boolean = false
+    var caracter: Char = 'A'
 
     /* si no quieres definir el tipo de datos solo declara la variable usando val o var pero
     este tipo de variable tiene que usarse en el mismo momento que se declara, ejemplo:
